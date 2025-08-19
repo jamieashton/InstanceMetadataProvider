@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net8.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <RootNamespace>InstanceMetadataProvider</RootNamespace>
+    </PropertyGroup>
+    
+    <ItemGroup>
+        <InternalsVisibleTo Include="InstanceMetadataProvider.E2eTests" />
+        <InternalsVisibleTo Include="InstanceMetadataProvider.UnitTests" />
+        <InternalsVisibleTo Include="DynamicProxyGenAssembly2" />
+        
+    </ItemGroup>
+    
+    <ItemGroup>
+      <PackageReference Include="AWSSDK.Core" Version="4.0.0.23" />
+      <PackageReference Include="Microsoft.Extensions.Hosting" Version="9.0.8" />
+      <PackageReference Include="Microsoft.Extensions.Http" Version="9.0.8" />
+      <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="9.0.8" />
+      <PackageReference Include="Microsoft.Extensions.Options" Version="9.0.8" />
+    </ItemGroup>
+
+</Project>
